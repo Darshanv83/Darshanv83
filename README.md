@@ -180,18 +180,43 @@ flowchart TD
 
 ## `07` / Current terminal
 
+┌──(darshan㉿backend)-[~/engineering]
+└─$ whoami
+
+   Darshan Vadoliya
+   Backend Developer | India
+
+┌──(darshan㉿backend)-[~/engineering]
+└─$ cat focus.txt
+
+   [01] Backend Engineering
+   [02] REST API Development
+   [03] Database Architecture
+   [04] System Design
+
+┌──(darshan㉿backend)-[~/engineering]
+└─$ stack --core
+
+   Node.js       ██████████
+   TypeScript    ██████████
+   MongoDB       ██████████
+   Docker        ████████░░
+
+┌──(darshan㉿backend)-[~/engineering]
+└─$ system.status
+
+   STATUS    : ONLINE
+   LEARNING  : CONTINUOUS
+   BUILDING  : IN PROGRESS
+
+   Learning continuously.
+   Building consistently.
+
+┌──(darshan㉿backend)-[~/engineering]
+└─$ _
+
 <div align="center">
-
-<table width="100%" border="0" cellpadding="0" cellspacing="0"> <tr> <td bgcolor="#161b22">
-
-<table width="100%" cellpadding="10" cellspacing="0"> <tr> <td> <sub>🔴 &nbsp; 🟡 &nbsp; 🟢 &nbsp; darshan@backend — ~/engineering</sub> </td> <td align="right"> <sub>TERMINAL v1.0</sub> </td> </tr> </table>
-
-</td> </tr> <tr> <td bgcolor="#0d1117">
-
-<pre> <span>┌──(darshan㉿backend)-[~/engineering]</span> <span>└─$</span> <b>whoami</b>      <span>Darshan Vadoliya</span>     <span>Backend Developer | India</span>   <span>┌──(darshan㉿backend)-[~/engineering]</span> <span>└─$</span> <b>cat focus.txt</b>      <span>01.</span> Backend Engineering     <span>02.</span> REST API Development     <span>03.</span> Database Architecture     <span>04.</span> System Design   <span>┌──(darshan㉿backend)-[~/engineering]</span> <span>└─$</span> <b>stack --core</b>      <span>NODE.JS</span>       ●     <span>TYPESCRIPT</span>    ●     <span>MONGODB</span>       ●     <span>DOCKER</span>        ●   <span>┌──(darshan㉿backend)-[~/engineering]</span> <span>└─$</span> <b>system.status</b>      <span>[ ONLINE ]</span> Learning continuously.     <span>[ ACTIVE ]</span> Building consistently.     <span>[ NEXT   ]</span> Better systems. Better solutions.   <span>└─$</span> <span>_</span> </pre>
-
-</td> </tr> <tr> <td bgcolor="#161b22" align="right"> <sub>● SYSTEM ONLINE &nbsp; | &nbsp; BUILT WITH CURIOSITY</sub> </td> </tr> </table>
-
+<sub>● SYSTEM ONLINE &nbsp; | &nbsp; BUILT WITH CURIOSITY</sub>
 </div>
 
 ## `08` / Let's connect
