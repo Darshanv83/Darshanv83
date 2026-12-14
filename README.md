@@ -23,23 +23,49 @@
 
 ## `01` / About me
 
-```ts
-const darshan = {
-  name: "Darshan Vadoliya",
-  role: "Backend Developer",
-  focus: ["REST APIs", "Backend Architecture", "Database Design"],
-  currentlyBuilding: "Practical backend applications",
-  coreStack: ["Node.js", "TypeScript", "MongoDB", "Docker"],
-  mindset: "Understand the problem. Design the system. Ship with care."
-};
-```
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>Hey, I'm Darshan 👋</h3>
+      <p>
+        I'm a <b>Backend Developer</b> from India who enjoys designing
+        reliable APIs, building practical applications, and turning
+        complex problems into clean solutions.
+      </p>
+      <p>
+        My main focus is backend engineering with Node.js, TypeScript,
+        and MongoDB. I care about readable code, thoughtful architecture,
+        and building software that is easy to maintain.
+      </p>
+    </td>
+    <td width="42%" valign="top">
+      <h3>⚡ At a glance</h3>
+      <p>📍 <b>Location:</b> India</p>
+      <p>💻 <b>Role:</b> Backend Developer</p>
+      <p>🧩 <b>Focus:</b> APIs & system architecture</p>
+      <p>🌱 <b>Learning:</b> System Design</p>
+      <p>🎯 <b>Goal:</b> Build useful, dependable software</p>
+    </td>
+  </tr>
+</table>
 
-- Building backend applications and exploring scalable system design.
-- Interested in API design, authentication, data modeling, and maintainable code.
-- I enjoy turning practical problems into useful software.
-- Always learning, experimenting, and improving one commit at a time.
+### What I work with
 
-> **Engineering principle:** Make it understandable first, reliable always, and scalable when the product needs it.
+<div align="left">
+  <img src="https://img.shields.io/badge/Node.js-171717?style=flat-square&logo=nodedotjs&logoColor=83CD29" alt="Node.js" />
+  <img src="https://img.shields.io/badge/TypeScript-171717?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Express.js-171717?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express.js" />
+  <img src="https://img.shields.io/badge/MongoDB-171717?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Docker-171717?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+</div>
+
+- 🚀 Building backend applications and REST APIs.
+- 🧠 Exploring database design, authentication, and system architecture.
+- 🛠️ Improving code quality through clean structure and reusable services.
+- 📚 Learning continuously and applying new ideas in real projects.
+
+> **My engineering principle:** Keep it simple. Make it reliable. Improve it continuously.
+
 
 ## `02` / Technology stack
 
