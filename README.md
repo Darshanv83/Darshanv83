@@ -180,35 +180,61 @@ flowchart TD
 
 ## `07` / Current terminal
 
-```bash
-┌──(darshan㉿backend)-[~/engineering]
-└─$ whoami
-   Darshan Vadoliya
+<div align="center">
 
-└─$ focus --current
-   Backend engineering | API design | System architecture
+<table width="100%" border="0" cellpadding="0" cellspacing="0"> <tr> <td bgcolor="#161b22">
 
-└─$ stack --core
-   Node.js  TypeScript  MongoDB  Docker
+<table width="100%" cellpadding="10" cellspacing="0"> <tr> <td> <sub>🔴 &nbsp; 🟡 &nbsp; 🟢 &nbsp; darshan@backend — ~/engineering</sub> </td> <td align="right"> <sub>TERMINAL v1.0</sub> </td> </tr> </table>
 
-└─$ status
-   Learning continuously. Building consistently.
+</td> </tr> <tr> <td bgcolor="#0d1117">
 
-└─$ _
-```
+<pre> <span>┌──(darshan㉿backend)-[~/engineering]</span> <span>└─$</span> <b>whoami</b>      <span>Darshan Vadoliya</span>     <span>Backend Developer | India</span>   <span>┌──(darshan㉿backend)-[~/engineering]</span> <span>└─$</span> <b>cat focus.txt</b>      <span>01.</span> Backend Engineering     <span>02.</span> REST API Development     <span>03.</span> Database Architecture     <span>04.</span> System Design   <span>┌──(darshan㉿backend)-[~/engineering]</span> <span>└─$</span> <b>stack --core</b>      <span>NODE.JS</span>       ●     <span>TYPESCRIPT</span>    ●     <span>MONGODB</span>       ●     <span>DOCKER</span>        ●   <span>┌──(darshan㉿backend)-[~/engineering]</span> <span>└─$</span> <b>system.status</b>      <span>[ ONLINE ]</span> Learning continuously.     <span>[ ACTIVE ]</span> Building consistently.     <span>[ NEXT   ]</span> Better systems. Better solutions.   <span>└─$</span> <span>_</span> </pre>
+
+</td> </tr> <tr> <td bgcolor="#161b22" align="right"> <sub>● SYSTEM ONLINE &nbsp; | &nbsp; BUILT WITH CURIOSITY</sub> </td> </tr> </table>
+
+</div>
 
 ## `08` / Let's connect
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Darshanv83)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)
-[![Email](https://img.shields.io/badge/Email-171717?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:YOUR_EMAIL@example.com)
+<br/>
+
+<sub>HAVE A PROJECT IN MIND?</sub>
+
+<h2>Let's build something<br/>meaningful together.</h2>
+
+<p> I enjoy connecting with developers, exploring ideas, <br/> and building software that solves real problems. </p>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=90&section=footer&color=0:ff7a1a,100:171717" width="100%" alt="Orange footer" />
+<a href="https://github.com/Darshanv83"> <img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> </a> &nbsp; <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"> <img src="https://img.shields.io/badge/LINKEDIN-171717?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/> </a> &nbsp; <a href="mailto:YOUR_EMAIL@example.com"> <img src="https://img.shields.io/badge/EMAIL-171717?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/> </a>
 
-**“Good systems are not accidental. They are designed, tested, and improved.”**
+<br/> <br/>
+
+<table width="100%" border="0" cellpadding="18" cellspacing="0"> <tr> <td align="center" bgcolor="#171717">
+
+<sub>LET'S TURN IDEAS INTO REALITY</sub>
+
+<h3>Good systems are not accidental.</h3>
+
+<sub>They are designed, tested, and improved.</sub>
+
+<br/>
+<br/>
+
+<img src="https://img.shields.io/badge/ENGINEERED_WITH-LOVE_&_LOGIC-ff7a1a?style=flat-square&labelColor=171717" alt="Engineered with love and logic"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<sub>© 2026 DARSHAN VADOLIYA   ·   BACKEND DEVELOPER</sub>
+
+<br/>
+
+<sub>BUILDING THE BACKEND. THINKING BEYOND THE CODE.</sub>
 
 </div>
