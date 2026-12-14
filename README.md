@@ -309,3 +309,13 @@ around real access needs.
 **"Good systems are not accidental. They are designed, tested, and
 improved."**
 :::
+
+<h2 align="center">Contribution Universe</h2>
+
+<div align="center">
+  <img
+    src="./profile-3d-contrib/profile-night-rainbow.svg"
+    width="100%"
+    alt="Darshan's 3D Contributions"
+  />
+</div>
